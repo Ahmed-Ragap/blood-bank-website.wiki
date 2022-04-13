@@ -9,7 +9,7 @@
 
 ***
 
-### this website is about a web design company that design and develop websites
+### this website is about a blood-bank-website
 
 
 
@@ -18,7 +18,7 @@
 # 1. Html5
 # 2. Css3
 # 3. Sass
-# 4. Bootstarp
+# 4. Bootstrap
 # 5. Javascript
 # 6. Some Animation  
 # 7. Animation 
